@@ -1,0 +1,101 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin: auto;
+  background: linear-gradient(280deg, blue, lightblue);
+}
+
+main {
+  padding: 30px 0;
+
+}
+
+h1 {
+  font-size: 40px;
+  color:rgb(63, 92, 100);
+  
+}
+
+h2 {
+  font-size:20px;
+  color: rgb(38, 28, 28);
+
+}
+
+
+.search-form {
+  font-size: 16px;
+  text-align: center;
+  border-radius: 6px;
+  
+}
+
+.search-button {
+  background: lightblue;
+  padding: 5px 5px;
+  font-size: 16px;
+  margin-left: 5px;
+  border-radius: 6px;
+  
+}
+
+.status {
+  color:rgb(221, 222, 231);
+}
+
+.status-error {
+  color:rgb(221, 222, 231);
+}
+
+
+.description {
+  font-size: 16px;
+  color:rgb(219, 211, 211);
+  font-weight: bold;
+}
+
+
+.temp {
+  color: rgb(225, 178, 127);
+  font-size: 16px;
+  font-size: bold;
+  
+}
+
+p.humidity-wind-speed {
+  padding-bottom: 60px;
+  font-size: 10px;
+}
+
+p.temp-min-max {
+  color: rgb(201, 109, 10);
+  font-size: 16px;
+  font-size: bold;
+}
+
+.forecast {
+  font-size: 16px;
+  color:rgb(219, 211, 211);
+  display: grid;
+  grid-template-columns:repeat(3,1fr);
+  gap: 12px;
+   
+}
+
+.forecast-card {
+  font-size: 16px;
+  color: rgb(219, 211, 211);
+  padding-bottom: 60px;
+
+}
+
+.temp-wrap {
+  padding-top: 0;
+ 
+}
+
+a{
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
