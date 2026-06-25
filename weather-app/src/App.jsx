@@ -130,7 +130,7 @@ function App() {
 
       <footer>
         <p> The project was coded by Patricia Maysh and is 
-          <a href="https://github.com/PatriciaMaysh/React-weather-app.git" target="_blank"> open-sounded on GitHub</a> and <a href="" target="_blank"> hosted on Netlify</a>
+          <a href="https://github.com/PatriciaMaysh/React-weather-app.git" target="_blank"> open-sounded on GitHub</a> and <a href="react-forecast-weather.netlify.app" target="_blank"> hosted on Netlify</a>
 
         </p>
       </footer>
