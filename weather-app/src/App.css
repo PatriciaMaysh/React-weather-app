@@ -2,7 +2,7 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   text-align: center;
   margin: auto;
-  background: linear-gradient(280deg, blue, lightblue);
+  background: linear-gradient(-300deg, blue, lightblue);
 }
 
 main {
@@ -27,7 +27,20 @@ h2 {
   font-size: 16px;
   text-align: center;
   border-radius: 6px;
+  padding: 5px 5px;
   
+}
+
+.search-form input[type="search"] {
+  padding: 5px 5px;
+  font-size:16px;
+  border: 2px solid;
+  border-radius:25px;
+  outline: none;
+  width: 260px;
+  background: rgba(255, 255, 255, 0.9);
+  transition: border-color 0.3s, box-shadow 0.3s;
+
 }
 
 .search-button {
@@ -35,7 +48,7 @@ h2 {
   padding: 5px 5px;
   font-size: 16px;
   margin-left: 5px;
-  border-radius: 6px;
+  border-radius: 25px;
   
 }
 
@@ -56,9 +69,9 @@ h2 {
 
 
 .temp {
-  color: rgb(225, 178, 127);
+  color: rgb(201, 109, 10);
   font-size: 16px;
-  font-size: bold;
+  font-weight: bolder;
   
 }
 
@@ -70,7 +83,7 @@ p.humidity-wind-speed {
 p.temp-min-max {
   color: rgb(201, 109, 10);
   font-size: 16px;
-  font-size: bold;
+  font-weight: bolder;
 }
 
 .forecast {
@@ -79,7 +92,13 @@ p.temp-min-max {
   display: grid;
   grid-template-columns:repeat(3,1fr);
   gap: 12px;
-   
+  
+}
+
+.forecast-card:hover {
+  background-color:rgba(173, 216, 230, 0.3);
+  border-radius: 8px;
+
 }
 
 .forecast-card {
